@@ -1,17 +1,16 @@
 import React, { Component } from 'react';
 import './App.css';
-import 'whatwg-fetch';
-import Main from '../Main';
+import TodoApp from '../TodoApp';
 
 class App extends Component {
   render() {
     return (
       <div className="App">
         <header className="App-header">
-          <h1 className="App-title">TV Series App</h1>
+          <h1 className="App-title">Todo App</h1>
         </header>
-        
-        <Main />
+
+        <TodoApp />
       </div>
     );
   }
