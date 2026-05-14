@@ -1,0 +1,164 @@
+.TodoApp {
+  align-items: center;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f8fafc 45%, #fef3c7 100%);
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  min-height: calc(100vh - 86px);
+  padding: 48px 20px;
+}
+
+.TodoApp-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.16);
+  box-sizing: border-box;
+  max-width: 640px;
+  padding: 40px;
+  text-align: left;
+  width: 100%;
+}
+
+.TodoApp-eyebrow {
+  color: #2563eb;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+.TodoApp h2 {
+  color: #0f172a;
+  font-size: 2.4rem;
+  margin: 0;
+}
+
+.TodoApp-copy {
+  color: #475569;
+  line-height: 1.6;
+  margin: 12px 0 28px;
+}
+
+.TodoApp-form {
+  display: flex;
+  gap: 12px;
+}
+
+.TodoApp-form input {
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  box-sizing: border-box;
+  flex: 1;
+  font-size: 1rem;
+  padding: 14px 16px;
+}
+
+.TodoApp-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+  outline: none;
+}
+
+.TodoApp-form button,
+.TodoApp-clear,
+.TodoApp-delete {
+  border: 0;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.TodoApp-form button {
+  background: #2563eb;
+  color: #fff;
+  padding: 0 22px;
+}
+
+.TodoApp-summary {
+  color: #64748b;
+  display: flex;
+  font-size: 0.9rem;
+  font-weight: 700;
+  gap: 16px;
+  margin: 22px 0 14px;
+}
+
+.TodoApp-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.TodoApp-item {
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding: 14px 16px;
+}
+
+.TodoApp-toggle {
+  align-items: center;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  gap: 12px;
+  line-height: 1.4;
+}
+
+.TodoApp-toggle input {
+  height: 18px;
+  width: 18px;
+}
+
+.TodoApp-item--completed .TodoApp-toggle span {
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.TodoApp-delete {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 9px 12px;
+}
+
+.TodoApp-clear {
+  background: #0f172a;
+  color: #fff;
+  margin-top: 20px;
+  padding: 12px 16px;
+}
+
+.TodoApp-empty {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  color: #64748b;
+  margin: 0;
+  padding: 24px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .TodoApp-card {
+    padding: 28px 20px;
+  }
+
+  .TodoApp-form {
+    flex-direction: column;
+  }
+
+  .TodoApp-form button {
+    padding: 14px 16px;
+  }
+
+  .TodoApp-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
